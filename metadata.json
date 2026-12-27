@@ -1,0 +1,8 @@
+{
+  "name": "★G E N\"Z TODAY★.",
+  "description": "Create the complete frontend and backend structure for the e-commerce website named ★G E N\"Z TODAY★. Apply a beautiful pink and red color theme with modern CSS, and implement strict backend security measures, data encryption, and secure authentication to prevent hacking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
